@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+env/
+venv/
+*.egg-info/
+
+# Outputs (don't upload generated reports)
+outputs/*
+!outputs/.gitkeep
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys
+*.env
+.env*

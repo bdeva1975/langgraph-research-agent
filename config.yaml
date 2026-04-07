@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────────────
+# LangGraph Research Agent — Configuration
+# ─────────────────────────────────────────────────────
+
+llm:
+  model: "gpt-4o-mini"
+  temperature: 0
+  max_tokens: 2000
+
+search:
+  max_results: 5              # number of web search results per query
+  max_searches: 3             # maximum search queries to generate
+
+scraper:
+  max_chars: 5000             # max characters to scrape per page
+  timeout: 10                 # request timeout in seconds
+
+summarizer:
+  max_summary_length: 500     # max words per source summary
+  final_report_length: 1000   # max words for final research report
+
+rewriter:
+  num_queries: 3              # number of search queries to generate
+
+output:
+  dir: "outputs/"
+  save_report: true           # save final report to file
